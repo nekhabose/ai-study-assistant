@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables (NEVER commit these!)
+.env
+*.env
+
+# Build outputs
+dist/
+build/
+
+# Uploaded files
+uploads/
+backend/uploads/
+
+# OS files
+.DS_Store
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database
+*.sqlite
+*.db
